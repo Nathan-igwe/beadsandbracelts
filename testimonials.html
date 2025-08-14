@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beads and Bracelets — Testimonials</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="brand" href="index.html"><div class="logo"></div><span>Beads and Bracelets</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="btn theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+      <a class="btn" href="cart.html">Cart <span class="badge" data-cart-count>0</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <h2>Testimonials</h2>
+    <div class="grid">
+      <div class="card"><div class="body"><strong>“Subtle luxury.”</strong><p class="muted">The Minimal Cuff feels premium without shouting. — Ife</p></div></div>
+      <div class="card"><div class="body"><strong>“No allergic reaction.”</strong><p class="muted">Finally a bracelet I can wear daily. — Tominsi</p></div></div>
+      <div class="card"><div class="body"><strong>“Great value.”</strong><p class="muted">Quality vs price is unmatched. Quick support too. — David</p></div></div>
+      <div class="card"><div class="body"><strong>“Gift-ready.”</strong><p class="muted">Packaging was gorgeous, saved me time. — Anderson</p></div></div>
+      <div class="card"><div class="body"><strong>“Fits perfectly.”</strong><p class="muted">Adjustable Leather Wrap is so comfy. — Christen</p></div></div>
+      <div class="card"><div class="body"><strong>“Durable clasp.”</strong><p class="muted">Survived a beach trip and still shines. — Alice</p></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">© <span id="year"></span> Beads and Bracelets </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beads and Bracelets — Collections</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="brand" href="index.html"><div class="logo"></div><span>Beads and Bracelets</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="btn theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+      <a class="btn" href="cart.html">Cart <span class="badge" data-cart-count>0</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <h2>All bracelets</h2>
+    <p class="muted">Find your next signature piece.</p>
+    <div id="product-grid" data-list="all" class="grid"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">© <span id="year"></span> Beads and Bracelets</div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
+</body>
+</html>
